@@ -62,7 +62,7 @@ Em algum ponto do projeto foi considerado termos um sistema de conquistas! poré
 Esse jogo é uma prova, tanto para mim e meus colegas de equipe, tanto para todos aqueles que um dia sonham em se tornarem programadores, muitos da minha equipe não possuíam qualquer experiencia na área de design ou desenvolvimento, porém com dedicação, esforço e ***muita sanidade!*** superamos estes desafios juntos! nosso jogo não é perfeito, porém é a representação de todo nosso sangue, suor e lagrimas! então se você por um acaso acabou lendo essas palavras finais, te desejo uma boa sorte, seja desenvolvendo um jogo próprio, com amigos ou qualquer outro projeto de sua vida! Obrigado pelo seu tempo e Aproveite o Jogo!
 \~ Gabriel
 
-
+⚠️ O Repositorio do jogo teve que ser substituido de ultima hora por problemas envolvendo o Github pages, mas o projeto original ainda está publico para ver seu historico de commits!
 
 
 
